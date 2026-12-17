@@ -1,11 +1,10 @@
+import mark from "../assets/crest-mark.png";
+
 export function Logo() {
   return (
-    <div className="logo">
-      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M3 27 L16 5 L29 27 Z" fill="var(--indigo)" />
-        <path d="M10 27 L16 16 L22 27 Z" fill="var(--sand)" />
-      </svg>
+    <a href="#top" className="logo" aria-label="Crest home">
+      <img className="logo__mark" src={mark} alt="" width={37} height={40} />
       <span className="logo__text">Crest</span>
-    </div>
+    </a>
   );
 }

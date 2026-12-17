@@ -9,7 +9,7 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="page">
+    <div className="page" id="top">
       <Nav />
       <main>
         <Hero />
