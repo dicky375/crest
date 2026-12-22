@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Logo } from "./Logo";
 
 export function Nav() {
@@ -8,9 +9,10 @@ export function Nav() {
         <a href="#landmarks">Landmarks</a>
         <a href="#areas">Areas</a>
         <a href="#how">How it works</a>
-        <a href="#list" className="btn btn--dark">
+        <Link to="/tenant">Find a home</Link>
+        <Link to="/landlord" className="btn btn--dark">
           List a property
-        </a>
+        </Link>
       </nav>
     </header>
   );

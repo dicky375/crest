@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import mark from "../assets/crest-mark.png";
 import { Skyline } from "./Skyline";
 
@@ -13,12 +14,12 @@ export function Hero() {
             students living beyond the campus gates. Free for tenants.
           </p>
           <div className="hero__actions">
-            <a href="#areas" className="btn btn--indigo">
+            <Link to="/tenant" className="btn btn--indigo">
               Browse rentals
-            </a>
-            <a href="#list" className="btn btn--outline">
+            </Link>
+            <Link to="/landlord" className="btn btn--outline">
               I'm a landlord
-            </a>
+            </Link>
           </div>
         </div>
         <img className="hero__mark" src={mark} alt="Crest leaf logo" width={186} height={200} />
